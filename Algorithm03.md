@@ -1,4 +1,3 @@
-Welcome to the LeetCode_Yanxin wiki!
 Caution: empty string; string with only one char; string without repeating!
 ```
 class Solution {
